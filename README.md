@@ -29,4 +29,4 @@
    - https://pixabay.com/es/photos/caf%C3%A9-granos-de-caf%C3%A9-taza-5498486/
    - https://pixabay.com/es/vectors/logo-azul-libre-2067396/
 ## Aclaración
- - Este proyecto es una practica personal a modo de aprendizaje sin animo de lucro, no da ninguna directriz ni plan real de actuación empresarial. Asi mismo la empresa es ficticiaExplicación de proceso de trabajo
+ - Este proyecto es una practica personal a modo de aprendizaje sin animo de lucro, no da ninguna directriz ni plan real de actuación empresarial. Asi mismo la empresa es ficticia
